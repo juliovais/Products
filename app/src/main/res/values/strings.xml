@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Products</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_load_products">Error loading products.</string>
+    <string name="search_products">Search products</string>
+    <string name="clear_search">Clear search</string>
+    <string name="back">Back</string>
+    <string name="no_products_match">No products match \"%1$s\"</string>
+    <string name="rating_value">Rating: %1$.1f</string>
+    <string name="product_grid_supporting_text">$%1$.2f - Rating: %2$.1f</string>
+    <string name="detail_label_price">Price</string>
+    <string name="detail_label_discount">Discount</string>
+    <string name="detail_label_stock">Stock</string>
+    <string name="detail_label_rating">Rating</string>
+    <string name="price_value">$%1$.2f</string>
+    <string name="discount_value">%1$.1f%%</string>
+    <string name="stock_value">%1$d units</string>
+    <string name="rating_out_of_five">%1$.1f / 5.0</string>
+</resources>
